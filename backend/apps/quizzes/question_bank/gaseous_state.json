@@ -1,0 +1,11 @@
+[
+  {
+    "external_id": "G1",
+    "text": "Which law states that volume of a gas is inversely proportional to pressure at constant temperature?",
+    "options": ["Charles' law", "Boyle's law", "Avogadro's law", "Graham's law"],
+    "correct_option_index": 1,
+    "explanation": "Boyle's law: PV = constant at constant temperature.",
+    "difficulty": "easy"
+  }
+]
+

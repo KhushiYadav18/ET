@@ -1,0 +1,30 @@
+# Node.js / Frontend
+node_modules/
+dist/
+build/
+.cache/
+.tmp/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Dependency directories
+bower_components/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Frontend config files
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+package.json

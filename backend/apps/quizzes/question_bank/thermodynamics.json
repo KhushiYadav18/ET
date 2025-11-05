@@ -1,0 +1,11 @@
+[
+  {
+    "external_id": "T1",
+    "text": "The first law of thermodynamics is a statement of which principle?",
+    "options": ["Conservation of mass", "Conservation of energy", "Entropy increase", "Ideal gas behavior"],
+    "correct_option_index": 1,
+    "explanation": "Energy can neither be created nor destroyed, only transformed.",
+    "difficulty": "easy"
+  }
+]
+

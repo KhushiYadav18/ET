@@ -1,0 +1,11 @@
+[
+  {
+    "external_id": "P1",
+    "text": "Which of the following is a property of p-block elements?",
+    "options": ["They are all metals", "They form covalent bonds", "They are all gases", "They have no variable valency"],
+    "correct_option_index": 1,
+    "explanation": "Many p-block elements form covalent bonds due to comparable electronegativities.",
+    "difficulty": "easy"
+  }
+]
+
